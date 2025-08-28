@@ -1,17 +1,20 @@
 # Myna Marketing - Lista de Tarefas (Desenvolvimento Incremental)
 
 ## Requisito 1: Estrutura Base do Projeto
-- [ ] Criar aplicativo Flask backend
-- [ ] Configurar estrutura de pastas e arquivos
-- [ ] Configurar banco de dados SQLite
-- [ ] Testar backend básico funcionando
-- [ ] Implantar e validar estrutura base
+- [x] Criar aplicativo Flask backend
+- [x] Configurar estrutura de pastas e arquivos
+- [x] Configurar banco de dados SQLite
+- [x] Testar backend básico funcionando
+- [x] Implantar e validar estrutura base
 
 ## Requisito 2: Sistema de Autenticação Básico
 - [ ] Implementar modelo User com perfis (Admin, SEO, Cliente)
 - [ ] Criar sistema de autenticação JWT
 - [ ] Implementar rotas de login/logout
 - [ ] Testar autenticação funcionando
+- [ ] Implantar e validar autenticação
+
+## Status Atual: Requisito 2 - Sistema de Autenticação Básico
 - [ ] Implantar e validar autenticação
 
 ## Requisito 3: Interface de Login
