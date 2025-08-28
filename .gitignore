@@ -1,0 +1,118 @@
+.local/
+.cache/
+.browser_data/
+
+# ==========================
+#   REGRAS GERAIS
+# ==========================
+
+# Logs
+*.log
+*.log.*
+
+# Caches e temporários
+*.tmp
+*.swp
+*.swo
+*.bak
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+
+# ==========================
+#   NODE.JS / NPM / NVM
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+# Cache do npm/yarn
+.npm/
+.yarn/
+.pnp.*
+.cache/
+# Build output
+dist/
+build/
+out/
+
+# ==========================
+#   PYTHON
+# ==========================
+# Compilados
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# Artefatos de pacotes
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheels/
+
+# Cache e testes
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# ==========================
+#   EDITORES / IDEs
+# ==========================
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+
+# Outros
+*.sublime-workspace
+*.sublime-project
+
+# ==========================
+#   SISTEMA OPERACIONAL
+# ==========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================
+#   EXCEÇÕES IMPORTANTES
+# ==========================
+# Permitir dotfiles pessoais
+!.bashrc
+!.zshrc
+!.profile
+!.gitconfig
+!.nvmrc
+!.npmrc
+!.python-version
+
+.browser_data_dir/
